@@ -1,4 +1,4 @@
-Welcome to the Loterias_Python wiki!
+Welcome to the Loterias (Python) wiki!
 
 # Loterias Caixa
 
